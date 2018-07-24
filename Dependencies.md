@@ -13,12 +13,10 @@
 | [GATK](https://software.broadinstitute.org/gatk/) | v.3.8 | Variant Calling
 | [LoFreq](http://csb5.github.io/lofreq/) | v2.1.3.1 | Variant Calling
 | [Minimap2](https://github.com/lh3/minimap2) | v2.11 | Read Mapping
-| [PEAT](https://github.com/jhhung/PEAT) | | Adapter Trimmer
 | [Platypus](http://www.well.ox.ac.uk/platypus) | v0.8.1.1 | Variant Calling
 | [SAMtools](http://www.htslib.org/) | v1.9 | SAM to BAM/CRAM
 | [SAMtools](http://www.htslib.org/) | v1.9 | Variant Calling
 | [Scythe](https://github.com/vsbuffalo/scythe) | v0.992| Adapter Trimmer
-| [Segemehl](http://www.bioinf.uni-leipzig.de/Software/segemehl/) | | Read Mapping
 | [Seqpurge](https://github.com/imgag/ngs-bits) | v2.0 | Adapter Trimmer
 | [Skewer](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-15-182) | v0.2.2 | Variant Calling
 | [SNVer](https://www.ncbi.nlm.nih.gov/pubmed/21813454) | v0.5.3 | Variant Calling
